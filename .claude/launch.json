@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "marco-next",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\danyl\\OneDrive\\Desktop\\marco\\Nxtfirstapp",
+      "port": 3000
+    }
+  ]
+}
